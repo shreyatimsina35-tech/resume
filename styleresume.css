@@ -1,0 +1,73 @@
+ /* selects all the elements*/
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background-color: #9accd7;
+  color: #333;
+  line-height: 1.6;
+}
+
+/* Header */
+header {
+  background: #2d1157;
+  color: rgb(218, 218, 218);
+  text-align: center;
+  padding: 30px 10px;
+}
+
+header h1 {
+  font-size: 36px;
+}
+
+/* Sections */
+section {
+  padding: 30px;
+  max-width: 800px;
+  margin: auto;
+}
+
+h2 {
+  margin-bottom: 10px;
+  color: #222;
+}
+
+/* Skills */
+.skills ul {
+  list-style:none;
+}
+
+.skills li {
+  background: whitesmoke;
+  display:inline-block;
+  padding: 8px 12px;
+  margin: 5px;
+  border-radius: 5px;
+}
+
+/* Projects */
+.project-card {
+  background: white;
+  padding: 15px;
+  margin: 10px 0;
+  border-radius: 8px;
+}
+
+/* Contact  it defines class*/
+.contact {
+  text-align: center;
+}
+
+/* Footer */
+footer {
+  background: #2d1157;;
+  color: white;
+  text-align: center;
+  padding: 15px;
+  margin-top: 20px;
+}
